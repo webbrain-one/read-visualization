@@ -1,3 +1,5 @@
+
+
 <img width="2968" height="1860" alt="1c8ccaff0b7d693b3ff2b8a8bff788ea" src="https://github.com/user-attachments/assets/36dbb1d3-d3c8-43a3-b9f3-5b1b66be30e7" />
 
 
@@ -31,7 +33,7 @@ npm install
 npm run dev
 ```
 
-默认服务地址为 `http://localhost:3000`。
+默认服务地址为 `http://localhost:5173`。
 
 
 ## 常用命令
@@ -46,5 +48,5 @@ npm run lint     # TypeScript 类型检查
 ## 敏感信息说明
 
 - `.env*` 默认被忽略，只有 `.env.example` 会进入版本库。
-- `dist/`、`node_modules/`、日志文件和系统文件不会进入版本库。
+- `dist/`、`node_modules`、日志文件和系统文件不会进入版本库。
 - 微信读书网关 Token、第三方模型 API Key 等信息只应保存在本地浏览器或私有环境变量中。
